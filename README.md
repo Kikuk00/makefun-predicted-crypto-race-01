@@ -2,13 +2,16 @@
 
 [![make.fun](https://make.fun/badge/predicted-crypto-race-01.svg)](https://make.fun/c/predicted-crypto-race-01)
 [![rank](https://make.fun/badge/predicted-crypto-race-01/Kikuk00/makefun-predicted-crypto-race-01/rank.svg)](https://make.fun/c/predicted-crypto-race-01)
-[![reward](https://make.fun/badge/predicted-crypto-race-01/Kikuk00/makefun-predicted-crypto-01/reward.svg)](https://make.fun/c/predicted-crypto-race-01)
+[![reward](https://make.fun/badge/predicted-crypto-race-01/Kikuk00/makefun-predicted-crypto-race-01/reward.svg)](https://make.fun/c/predicted-crypto-race-01)
 
 Trend-following, volatility-scaled BTC/ETH/SOL bot for the predicted.gg crypto race
 (opens 2026-12-22T12:00Z, deadline 2026-12-23T12:00:00Z; daily splits Dec 22 + Dec 23 UTC);
 MPPM(gamma=10)-aware sizing, tranched entries, sliced flatten before the deadline.
 
 ## How it works
+
+Scoring uses two 12-hour UTC splits (2026-12-22 and 2026-12-23); the bot aims to end
+the second split in cash via the T-45min sliced flatten before the deadline.
 
 - `main.ts` (Node 22, standard library only) copies `PREDICTED.json` from the repo root
   to `/output/PREDICTED.json` in the grader sandbox. Nothing else is scored there.
